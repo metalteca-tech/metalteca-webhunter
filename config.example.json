@@ -1,0 +1,1 @@
+{"interval_minutes":60,"limit_per_query":10,"pages":[{"keyword":"estoque","name":"Exemplo: página para vigiar mudança","url":"https://example.com/"}],"queries":["ESP32 automação","ferramentas oficina lançamento"],"show_first":false,"sources":["web","github","hackernews"]}
